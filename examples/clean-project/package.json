@@ -1,0 +1,7 @@
+{
+  "name": "clean-app",
+  "dependencies": {
+    "expo-camera": "^15.0.0",
+    "expo-contacts": "^13.0.0"
+  }
+}

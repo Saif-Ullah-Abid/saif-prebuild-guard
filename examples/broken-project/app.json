@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "ExampleApp",
+    "slug": "example-app",
+    "version": "1.0.0",
+    "plugins": [
+      "expo-camera",
+      "expo-notifications",
+      "@react-native-firebase/messaging",
+      ["expo-build-properties", { "android": { "minSdkVersion": 24 } }],
+      ["expo-build-properties", { "android": { "minSdkVersion": 26 } }],
+      "expo-document-scanner-not-installed"
+    ]
+  }
+}

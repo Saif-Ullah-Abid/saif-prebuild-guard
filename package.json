@@ -1,0 +1,41 @@
+{
+  "name": "saif-prebuild-guard",
+  "version": "1.0.0",
+  "description": "Catches Expo config-plugin conflicts (missing packages, duplicate plugins, colliding native config keys) before you spend 10-20 minutes waiting for eas build to fail.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "saif-prebuild-guard": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "TS_NODE_PROJECT=tsconfig.test.json node -r ts-node/register --test tests/*.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "expo",
+    "eas-build",
+    "config-plugins",
+    "continuous-native-generation",
+    "cng",
+    "react-native",
+    "prebuild"
+  ],
+  "author": "Saif Ullah Abid",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Saif-Ullah-Abid/saif-prebuild-guard.git"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^22.0.0"
+  }
+}

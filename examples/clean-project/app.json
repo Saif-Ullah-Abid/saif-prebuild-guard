@@ -1,0 +1,6 @@
+{
+  "expo": {
+    "name": "CleanApp",
+    "plugins": ["expo-camera", "expo-contacts"]
+  }
+}
